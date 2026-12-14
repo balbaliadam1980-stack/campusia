@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pytest:*)",
+      "Bash(python -m evals.run_evals:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Edit(campusia/**)",
+      "Edit(tests/**)"
+    ],
+    "deny": [
+      "Read(.env)",
+      "Bash(git push:*)",
+      "Bash(rm -rf:*)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          { "type": "command", "command": "pytest -q >&2 || exit 2" }
+        ]
+      }
+    ]
+  }
+}

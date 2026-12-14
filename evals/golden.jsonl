@@ -1,0 +1,12 @@
+{"question": "Combien d'adresses d'hôtes sont utilisables dans un réseau /24 ?", "source_attendue": "reseaux-tcp-ip.md", "mots_cles": ["254"]}
+{"question": "Quelle est la différence entre TCP et UDP ?", "source_attendue": "reseaux-tcp-ip.md", "mots_cles": ["connexion"]}
+{"question": "Quel port utilise HTTPS ?", "source_attendue": "reseaux-tcp-ip.md", "mots_cles": ["443"]}
+{"question": "À quoi sert le DNS ?", "source_attendue": "reseaux-tcp-ip.md", "mots_cles": ["nom de domaine"]}
+{"question": "Qu'est-ce qu'une clé étrangère ?", "source_attendue": "bases-de-donnees-sql.md", "mots_cles": ["clé primaire"]}
+{"question": "Que signifie ACID ?", "source_attendue": "bases-de-donnees-sql.md", "mots_cles": ["atomicité"]}
+{"question": "Quelle différence entre INNER JOIN et LEFT JOIN ?", "source_attendue": "bases-de-donnees-sql.md", "mots_cles": ["jointure"]}
+{"question": "À quoi sert la clause HAVING ?", "source_attendue": "bases-de-donnees-sql.md", "mots_cles": ["groupes"]}
+{"question": "Comment définir une fonction en Python ?", "source_attendue": "python-initiation.md", "mots_cles": ["def"]}
+{"question": "Quelle est la différence entre une liste et un tuple ?", "source_attendue": "python-initiation.md", "mots_cles": ["modifiable"]}
+{"question": "À quoi sert le bloc finally ?", "source_attendue": "python-initiation.md", "mots_cles": ["finally"]}
+{"question": "Qui a gagné la Coupe du monde 1998 ?", "source_attendue": null, "mots_cles": ["ne trouve pas"]}

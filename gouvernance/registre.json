@@ -1,0 +1,34 @@
+{
+  "version": "2026-11",
+  "etablissement": "Établissement pilote",
+  "cas_usage": [
+    {
+      "id": "CU-01-tuteur",
+      "systeme": "CampusIA - agent tuteur",
+      "finalite": "aide_apprentissage",
+      "utilisateurs": ["étudiants et étudiantes inscrits aux UE pilotes"],
+      "donnees": ["questions des étudiants (masquées)", "supports de cours"],
+      "interagit_avec_personnes": true,
+      "qualification": "transparence",
+      "base_legale": "mission d'intérêt public (RGPD art. 6.1.e)",
+      "responsable": "direction de la pédagogie",
+      "reexamen": "2027-06-30",
+      "controle_humain": false,
+      "fournisseurs": ["anthropic", "openai"]
+    },
+    {
+      "id": "CU-02-qcm-entrainement",
+      "systeme": "CampusIA - générateur de QCM",
+      "finalite": "auto_evaluation",
+      "utilisateurs": ["enseignants et enseignantes", "étudiants et étudiantes"],
+      "donnees": ["supports de cours"],
+      "interagit_avec_personnes": true,
+      "qualification": "transparence",
+      "base_legale": "mission d'intérêt public (RGPD art. 6.1.e)",
+      "responsable": "direction de la pédagogie",
+      "reexamen": "2027-06-30",
+      "controle_humain": false,
+      "fournisseurs": ["anthropic", "openai"]
+    }
+  ]
+}

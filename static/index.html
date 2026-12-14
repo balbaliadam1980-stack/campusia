@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CampusIA — tuteur pédagogique</title>
+<style>
+  :root { --bg:#f6f7fb; --card:#fff; --ink:#1d2433; --muted:#6b7385; --accent:#c8553d; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:1rem 1.5rem; background:#1d2433; color:#fff; display:flex; gap:1rem; align-items:center; }
+  header small { color:#aab; }
+  main { max-width:820px; margin:1.5rem auto; padding:0 1rem; }
+  #fil { display:flex; flex-direction:column; gap:.8rem; min-height:50vh; }
+  .msg { padding:.8rem 1rem; border-radius:12px; background:var(--card); box-shadow:0 1px 3px #0001; white-space:pre-wrap; }
+  .moi { align-self:flex-end; background:#e8ecf7; }
+  .meta { font-size:.8rem; color:var(--muted); margin-top:.4rem; }
+  form { display:flex; gap:.5rem; margin-top:1rem; }
+  textarea { flex:1; padding:.7rem; border-radius:10px; border:1px solid #ccd; font:inherit; resize:vertical; }
+  button { background:var(--accent); color:#fff; border:0; border-radius:10px; padding:0 1.2rem; font-weight:600; cursor:pointer; }
+  label { font-size:.85rem; color:var(--muted); }
+</style>
+</head>
+<body>
+<header><strong>CampusIA</strong><small>Tuteur pédagogique fondé sur l’intelligence artificielle (IA générative) — les réponses sont générées automatiquement et peuvent contenir des erreurs</small></header>
+<main>
+  <div id="fil" aria-live="polite"></div>
+  <form id="f">
+    <textarea id="q" rows="2" placeholder="Posez une question sur vos cours…" required></textarea>
+    <button>Envoyer</button>
+  </form>
+  <label><input type="checkbox" id="expert"> Mode expert (modèle le plus puissant)</label>
+</main>
+<script>
+let sessionId = null;
+const fil = document.getElementById('fil');
+function ajouter(texte, classe, meta) {
+  const d = document.createElement('div');
+  d.className = 'msg ' + (classe || '');
+  d.textContent = texte;
+  if (meta) { const m = document.createElement('div'); m.className = 'meta'; m.textContent = meta; d.appendChild(m); }
+  fil.appendChild(d); d.scrollIntoView({behavior:'smooth'});
+}
+document.getElementById('f').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const q = document.getElementById('q'); const question = q.value.trim(); if (!question) return;
+  ajouter(question, 'moi'); q.value = '';
+  try {
+    const r = await fetch('/api/ask', {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({question, session_id: sessionId, expert: document.getElementById('expert').checked})});
+    const data = await r.json();
+    if (!r.ok) { ajouter('Erreur : ' + (data.detail || r.status)); return; }
+    sessionId = data.session_id;
+    const meta = `Sources : ${data.sources.join(', ') || 'aucune'} · ${data.input_tokens + data.output_tokens} tokens · ${data.cost_usd.toFixed(4)} $`;
+    ajouter(data.answer, '', meta);
+  } catch (err) { ajouter('Erreur réseau : ' + err); }
+});
+</script>
+</body>
+</html>

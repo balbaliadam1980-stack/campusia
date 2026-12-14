@@ -1,0 +1,9 @@
+services:
+  campusia:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file: .env
+    volumes:
+      - ./data/cours:/app/data/cours:ro   # supports de cours montés en lecture seule
+    restart: unless-stopped
