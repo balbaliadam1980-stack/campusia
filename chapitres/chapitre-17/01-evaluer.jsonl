@@ -1,0 +1,3 @@
+{"question": "Combien d'adresses d'hôtes sont utilisables dans un réseau /24 ?", "source_attendue": "reseaux-tcp-ip.md", "mots_cles": ["254"]}
+{"question": "Que signifie ACID ?", "source_attendue": "bases-de-donnees-sql.md", "mots_cles": ["atomicité"]}
+{"question": "Qui a gagné la Coupe du monde 1998 ?", "source_attendue": null, "mots_cles": ["ne trouve pas"]}

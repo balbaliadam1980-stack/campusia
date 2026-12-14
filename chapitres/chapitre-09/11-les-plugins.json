@@ -1,0 +1,6 @@
+{
+  "name": "outils-pedagogiques",
+  "version": "1.0.0",
+  "description": "Récapitulatifs de séance, génération et validation de QCM, relecture pédagogique, accès aux supports de cours via CampusIA.",
+  "author": { "name": "Équipe numérique de l'établissement" }
+}

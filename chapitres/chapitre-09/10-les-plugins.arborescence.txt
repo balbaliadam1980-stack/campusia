@@ -1,0 +1,14 @@
+outils-pedagogiques/
+├── .claude-plugin/
+│   └── plugin.json            le manifeste
+├── skills/
+│   ├── recapitulatif-seance/
+│   │   └── SKILL.md
+│   └── generer-qcm/
+│       ├── SKILL.md
+│       └── scripts/valider_qcm.py
+├── commands/
+│   └── recap.md               la commande /recap
+├── agents/
+│   └── relecteur-pedagogique.md
+└── .mcp.json                  connexion au serveur MCP de CampusIA

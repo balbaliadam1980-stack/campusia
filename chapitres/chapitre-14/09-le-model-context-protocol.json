@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "campusia": {
+      "command": "python",
+      "args": ["-m", "campusia.mcp_server"],
+      "cwd": "/chemin/vers/campusia"
+    }
+  }
+}

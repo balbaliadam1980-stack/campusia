@@ -1,0 +1,6 @@
+recapitulatif-seance/
+├── SKILL.md
+├── scripts/
+│   └── taux_presence.py
+└── ressources/
+    └── exemple-recapitulatif.md

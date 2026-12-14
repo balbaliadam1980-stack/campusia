@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "CampusIA (API)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": ["campusia.api:app", "--reload"],
+      "envFile": "${workspaceFolder}/.env",
+      "jinja": true
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "base-scolarite": {
+      "command": "<commande du serveur choisi>",
+      "args": ["<options>"],
+      "env": { "DATABASE_URL": "${DATABASE_URL_LECTURE_SEULE}" }
+    }
+  }
+}

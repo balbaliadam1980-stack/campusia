@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "fichiers": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem",
+               "/chemin/vers/Documents/Cours"]
+    }
+  }
+}

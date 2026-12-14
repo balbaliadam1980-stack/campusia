@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pytest:*)",
+      "Bash(python -m evals.run_evals:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Edit(campusia/**)",
+      "Edit(tests/**)"
+    ],
+    "deny": [
+      "Read(.env)",
+      "Bash(git push:*)",
+      "Bash(rm -rf:*)"
+    ]
+      }
+      }

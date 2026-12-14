@@ -1,0 +1,2 @@
+{"question": "Quelle est la différence entre TCP et UDP ?", "session_id": "3f9c...", "expert": false}
+{"session_id": "3f9c...", "answer": "TCP et UDP sont deux protocoles de la couche transport...", "sources": ["reseaux-tcp-ip.md#2", "reseaux-tcp-ip.md#3"], "input_tokens": 2140, "output_tokens": 186, "cost_usd": 0.0061, "models": ["claude-sonnet-5-5", "claude-sonnet-5-5"]}

@@ -1,0 +1,32 @@
+campusia/
+├── campusia/
+│   ├── __init__.py
+│   ├── config.py              configuration (variables d'environnement)
+│   ├── llm/
+│   │   ├── base.py            modèle de données neutre, interface
+│   │   ├── anthropic_provider.py
+│   │   ├── openai_provider.py
+│   │   ├── local_provider.py  modèle local (API compatible)
+│   │   ├── mock_provider.py   fournisseur simulé pour les tests
+│   │   └── router.py          repli, nouvelles tentatives, budget
+│   ├── rag/
+│   │   ├── chunker.py         chargement et découpage
+│   │   ├── bm25.py            index lexical
+│   │   └── store.py           base de connaissances
+│   ├── prompts.py             prompts système versionnés
+│   ├── guardrails.py          données personnelles, injections
+│   ├── tools.py               outils exposés au modèle
+│   ├── agent.py               boucle d'agent
+│   ├── quiz.py                QCM structurés et validés
+│   ├── costs.py               suivi des coûts
+│   ├── gouvernance.py         registre des cas d'usage
+│   ├── api.py                 API FastAPI
+│   └── mcp_server.py          serveur MCP
+├── static/index.html          interface web
+├── data/cours/                supports de cours
+├── gouvernance/registre.json  fiches des cas d'usage
+├── evals/                     jeu de référence et banc d'évaluation
+├── tests/                     tests (unitaires, API, SDK)
+├── Dockerfile, docker-compose.yml
+├── requirements.txt, .env.example
+└── README.md
